@@ -28,3 +28,17 @@ Similarly, the definition for `execute-assembly` could be:
 ```
 
 Because the `/path/to/assembly` argument is marked as an `Artefact`, the client will attempt to read the file from your local hard disk.  It's also worth noting that unless otherwise specified, an argument is not an artefact, is optional and has no default value.  Therefore, `Optional: true` is superfluous but included above for clarity.
+
+These can be leveraged to create short-hand commands.  For example:
+
+```yaml
+- Alias: klist
+  Description: List Kerberos tickets
+  Command: 17
+  Arguments:
+    - Name: assembly
+      Artefact: true
+      DefaultValue: C:\Tools\Rubeus.exe
+    - Name: args
+      DefaultValue: klist
+```
