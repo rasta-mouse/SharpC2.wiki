@@ -44,3 +44,25 @@ These can be leveraged to create short-hand commands.  For example:
 ```
 
 This would behave in the same way as `execute-assembly C:\Tool\Rubeus.exe klist`, but without having to type it out all the time.
+
+```text
+1a879736ab # klist
+[+] Tasked Drone to execute: C:\Tools\Rubeus\Rubeus\bin\Debug\Rubeus.exe klist
+[+] Drone checked in, sent 471656 bytes
+[+] Output received:
+
+
+   ______        _
+  (_____ \      | |
+   _____) )_   _| |__  _____ _   _  ___
+  |  __  /| | | |  _ \| ___ | | | |/___)
+  | |  \ \| |_| | |_) ) ____| |_| |___ |
+  |_|   |_|____/|____/|_____)____/(___/
+
+  v2.1.0
+
+
+Action: List Kerberos Tickets (Current User)
+
+[*] Current LUID    : 0xc4e9f
+```
