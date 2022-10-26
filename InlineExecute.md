@@ -1,6 +1,6 @@
 [InlineExecute](https://github.com/rasta-mouse/SharpC2/blob/main/Drone/Commands/InlineExecute.cs) allows authors to create their own post-ex .NET assemblies which behave the same as the built-in Drone commands.  They are advantageous over ExecuteAssembly because they can tap into public methods and properties of the Drone itself.
 
-Create a new .NET Framework Class Library within the SharpC2 solution and add a project reference to the Drone project.  Create a new class and have it implement the `IDroneCommand` interface.  This will produce the following boilerplate code:
+Create a new .NET Framework Class Library within the SharpC2 solution and add a reference to the Drone project.  Create a new class and have it implement the `IDroneCommand` interface.  This will produce the following boilerplate code:
 
 ```c#
 using System.Threading;
