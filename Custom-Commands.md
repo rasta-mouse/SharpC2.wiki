@@ -27,22 +27,4 @@ Similarly, the definition for `execute-assembly` could be:
       Optional: true
 ```
 
-Because the `/path/to/assembly` argument is marked as an `Artefact`, the client will attempt to read the file from your local hard disk.  It's also worth noting that unless otherwise specified, an argument is not an artefact, is optional and has no default value.  Therefore, `Optional: true` is superfluous but included here for clarity.
-
-You may define multiple aliases against the same command integer which is useful for creating easy short-cuts for regularly used commands.  For example, if we wanted to create a `klist` command using [Rubeus](https://github.com/GhostPack/Rubeus), we could do:
-
-```yaml
-- Alias: klist
-  Description: List Kerberos tickets
-  Command: 17
-  Arguments:
-    - Name: /path/to/assembly
-      Artefact: true
-      DefaultValue: C:\Tools\Rubeus.exe
-    - Name: args
-      DefaultValue: klist
-```
-
-This would be the equivalent of `execute-assembly C:\Tools\Rubeus.exe klist`.
-
-Combining this with [InlineExecute](https://github.com/rasta-mouse/SharpC2/blob/main/Drone/Commands/InlineExecute.cs) is the best way to extend Drone functionality.
+Because the `/path/to/assembly` argument is marked as an `Artefact`, the client will attempt to read the file from your local hard disk.  It's also worth noting that unless otherwise specified, an argument is not an artefact, is optional and has no default value.  Therefore, `Optional: true` is superfluous but included above for clarity.
