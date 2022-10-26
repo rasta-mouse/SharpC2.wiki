@@ -42,3 +42,5 @@ These can be leveraged to create short-hand commands.  For example:
     - Name: args
       DefaultValue: klist
 ```
+
+This would behave in the same way as `execute-assembly C:\Tool\Rubeus.exe klist`, but without having to type it out all the time.
