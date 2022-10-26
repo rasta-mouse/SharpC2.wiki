@@ -27,6 +27,8 @@ public class CustomClass : IDroneCommand
 
 The `Init` method brings in a reference to the core `Drone` class, which is required for sending data back to the Team Server.  You may access (and change) internal configurations of the Drone such as its sleep time and jitter, and access all of the internal helper functions and D/Invoke APIs.
 
+The `Execute` method is called when a task is received with the command integer `18`.
+
 For this simple example, let's just return the string "Hello World".
 
 ```c#
